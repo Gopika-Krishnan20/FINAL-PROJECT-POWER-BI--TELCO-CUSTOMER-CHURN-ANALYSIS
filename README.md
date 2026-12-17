@@ -5,7 +5,7 @@ Analysis of telco customer churn to find why customers leave.
 
 An interactive Power BI dashboard that analyses why telecom customers leave. It shows total customers, churned customers and churn rate, and breaks churn down by contract type, gender, internet service, payment method and tenure.
 
-![Dashboard preview](images/dashboard-preview.png)
+![Dashboard preview](https://github.com/Gopika-Krishnan20/FINAL-PROJECT-POWER-BI--TELCO-CUSTOMER-CHURN-ANALYSIS/blob/main/Screenshot%202026-12-17%20140012.png)
 
 ## Tools Used
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
